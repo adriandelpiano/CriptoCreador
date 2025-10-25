@@ -1,0 +1,8 @@
+# Configuration for GitHub Pages
+# This file is in YAML format, which is easily parsable.
+
+title: AI-Readable Crypto Creator Simulator
+description: An educational simulator for demonstrating the basic concepts of creating a cryptocurrency, structured for AI agent readability.
+
+# Using a standard Jekyll theme
+theme: jekyll-theme-minimal

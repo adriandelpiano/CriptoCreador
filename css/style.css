@@ -1,0 +1,106 @@
+/* General Body Styles */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Main container for centering content */
+.container {
+    max-width: 600px;
+    width: 100%;
+    text-align: center;
+}
+
+/* Header section styles */
+header h1 {
+    font-size: 2em;
+    color: #1c1e21;
+    margin-bottom: 0.5em;
+}
+
+/* Card style for the form */
+.form-card {
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    padding: 2em;
+    text-align: left;
+    margin-top: 2em;
+}
+
+.form-card h2 {
+    margin-top: 0;
+    margin-bottom: 1.5em;
+    text-align: center;
+    font-size: 1.5em;
+}
+
+/* Styling for input field groups */
+.input-group {
+    margin-bottom: 1.5em;
+}
+
+.input-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.5em;
+}
+
+.input-group input,
+.input-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 1em;
+}
+
+/* Action/Button section */
+.action-group {
+    margin-top: 2em;
+    padding-top: 1em;
+    border-top: 1px solid #e0e0e0;
+    text-align: center;
+}
+
+.simulated-cost {
+    margin-bottom: 1em;
+    font-size: 0.9em;
+    color: #606770;
+}
+
+.simulated-cost strong {
+    color: #000;
+}
+
+/* Call-to-action button */
+.cta-button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-size: 1.1em;
+    font-weight: 600;
+    width: 100%;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.cta-button:hover {
+    background-color: #0056b3;
+}
+
+/* Footer styles */
+footer {
+    margin-top: 2em;
+    font-size: 0.8em;
+    color: #888;
+}

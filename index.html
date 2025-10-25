@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Basic page metadata -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI-Readable Crypto Creator</title>
+
+    <!-- Link to external stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- START: AI-Readable Structured Data (JSON-LD) -->
+    <!-- This script block contains machine-readable data describing the purpose of this page. -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "name": "Simulador de Creación de Criptomonedas",
+      "description": "Una herramienta educativa para conceptualizar una moneda digital, permitiendo a los usuarios definir un nombre, símbolo y propósito.",
+      "mainEntity": {
+        "@type": "WebAPI",
+        "name": "CryptoCreatorAPI",
+        "description": "API simulada para la creación de una criptomoneda conceptual.",
+        "potentialAction": {
+          "@type": "Action",
+          "name": "Crear Criptomoneda",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "#",
+            "httpMethod": "POST",
+            "encodingType": "application/x-www-form-urlencoded",
+            "actionPlatform": [
+              "http://schema.org/DesktopWebPlatform",
+              "http://schema.org/MobileWebPlatform"
+            ]
+          },
+          "expects": {
+            "@type": "CreativeWork",
+            "name": "Concepto de Criptomoneda",
+            "description": "Define las propiedades de la criptomoneda a crear.",
+            "property": [
+              {
+                "@type": "PropertyValueSpecification",
+                "name": "crypto-name",
+                "description": "Nombre de la criptomoneda.",
+                "valueRequired": true
+              },
+              {
+                "@type": "PropertyValueSpecification",
+                "name": "crypto-symbol",
+                "description": "Símbolo o ticker de la criptomoneda.",
+                "valueRequired": true
+              },
+              {
+                "@type": "PropertyValueSpecification",
+                "name": "crypto-description",
+                "description": "Descripción del propósito de la criptomoneda.",
+                "valueRequired": false
+              }
+            ]
+          }
+        }
+      }
+    }
+    </script>
+    <!-- END: AI-Readable Structured Data (JSON-LD) -->
+</head>
+<body>
+
+    <!-- Wrapper for all content -->
+    <div class="container">
+
+        <!-- START: Header -->
+        <header>
+            <h1>Simulador de Creación de Criptomonedas</h1>
+            <p>Una herramienta educativa para conceptualizar una moneda digital.</p>
+        </header>
+        <!-- END: Header -->
+
+        <!-- START: Main Content -->
+        <main>
+            <!-- The form is the primary interactive element of this page -->
+            <article class="form-card">
+                <h2>Define tu Criptomoneda</h2>
+                <form action="#" method="post">
+
+                    <!-- Input Group: Cryptocurrency Name -->
+                    <section class="input-group">
+                        <label for="crypto-name">Nombre de la Criptomoneda</label>
+                        <input type="text" id="crypto-name" name="crypto-name" placeholder="Ej: CosmosCoin" required>
+                    </section>
+
+                    <!-- Input Group: Cryptocurrency Symbol -->
+                    <section class="input-group">
+                        <label for="crypto-symbol">Símbolo (Ticker)</label>
+                        <input type="text" id="crypto-symbol" name="crypto-symbol" placeholder="Ej: CSMC" maxlength="5" required>
+                    </section>
+
+                    <!-- Input Group: Cryptocurrency Description -->
+                    <section class="input-group">
+                        <label for="crypto-description">Descripción / Propósito</label>
+                        <textarea id="crypto-description" name="crypto-description" rows="4" placeholder="Describe el objetivo y la utilidad de tu moneda..."></textarea>
+                    </section>
+
+                    <!-- Action Group: Simulated payment and creation button -->
+                    <section class="action-group">
+                        <div class="simulated-cost">
+                            <span>Coste de Red (Simulado)</span>
+                            <strong>0.05 ETH</strong>
+                        </div>
+                        <button type="button" class="cta-button">Iniciar Creación (Simulado)</button>
+                    </section>
+
+                </form>
+            </article>
+        </main>
+        <!-- END: Main Content -->
+
+        <!-- START: Footer -->
+        <footer>
+            <p>Disclaimer: Este es un simulador con fines educativos. No se procesan pagos ni se crean criptomonedas reales.</p>
+        </footer>
+        <!-- END: Footer -->
+
+    </div>
+
+</body>
+</html>
